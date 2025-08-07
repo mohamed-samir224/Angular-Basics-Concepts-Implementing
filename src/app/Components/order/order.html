@@ -1,0 +1,7 @@
+ <div> <select [(ngModel)]="SelectesdcatId"><option *ngFor="let cat of Categories" [value]="cat.Id">{{cat.Name}}</option></select></div>
+
+  <app-products [recivedCatId]='SelectesdcatId'   (onTotalPriceChange)="CalcTotalPriceOnparent($event)">  </app-products>
+
+  <h3>Total Price : {{TotalPriceWillDisplayOnParent}}</h3> 
+
+

@@ -1,0 +1,14 @@
+{
+
+    "Products" : [{"Id":100 , "Name":"FlapTop" , "Price":10000 ,"Quantity":3 , "ImgUrl":"https://picsum.photos/id/237/200/300", "CateId":1},
+      {"Id":200 , "Name":"SlapTop" , "Price":10000 ,"Quantity":0 , "ImgUrl":"https://picsum.photos/id/237/200/300", "CateId":1},
+      {"Id":300 , "Name":"Iphone" , "Price":50000 ,"Quantity":2 , "ImgUrl":"https://picsum.photos/id/237/200/300", "CateId":2},
+      {"Id":400 , "Name":"Honor" , "Price":3045535 ,"Quantity":1 , "ImgUrl":"https://picsum.photos/id/237/200/300", "CateId":2},
+      {"Id":500 , "Name":"FTablet" , "Price":200000 ,"Quantity":0 , "ImgUrl":"https://picsum.photos/id/237/200/300", "CateId":3},
+      {"Id":600 , "Name":"STablet" , "Price":150000 ,"Quantity":4 , "ImgUrl":"https://picsum.photos/id/237/200/300", "CateId":3}],
+
+
+    "Categories" :[{"Id":1 ,"Name":"Laps" },
+  {"Id":2 , "Name":"Phons"},
+  {"Id":3 , "Name":"Tablets"}]
+}

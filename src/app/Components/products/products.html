@@ -1,0 +1,29 @@
+
+<!-- <div><p>cate: {{SelectesdcatId}}</p> -->
+
+  @if (recivedCatId > 0) {
+ <div class="card-group">
+      <div class="card"  appOwnedDirective="red" externalcolor="blue"  *ngFor="let prd of products" let i="index" [class.d-none]="prd.CateId!= recivedCatId" [style.background-color]="(prd.Quantity==0)?'yellow':'whith'">
+        <img class="card-img-top" src="https://picsum.photos/id/237/160/180" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">Name  : {{prd.Name}}</h5>
+          <p  class="card-text" >Price : {{prd.Price}}</p>
+          <p  class="card-text" >Quantity : {{prd.Quantity}}</p>
+          <input type="number" #countInp>
+          <button class="btn btn-success" (click)="buyFunc(countInp.value , prd.Price)"> buy</button>
+          <!-- <button class="btn btn-danger" routerLink="/Details" >Details</button> -->
+          <button class="btn btn-danger" (click)="NavigateToDetails(prd.Id)" >Details</button>
+
+        </div>
+      </div>
+    <div class="card-footer">
+      <small class="text-muted">Last updated <i class="fa fa-times" aria-hidden="true"></i> mins ago</small>
+   </div>
+</div>
+  }
+
+
+  
+  
+
+
